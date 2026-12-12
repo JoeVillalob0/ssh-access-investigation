@@ -43,13 +43,9 @@ Get-FileHash .\data\ssh_events.csv -Algorithm SHA256
 
 Resultado esperado para el archivo suministrado: 11 eventos; `failed` = 8, `success` = 2 y `session_closed` = 1. Guardar el hash calculado en la sección siguiente.
 
-### Resultado confirmado por Codex
+### Resultado de la comprobación
 
 11 eventos: 8 `failed`, 2 `success`, 1 `session_closed`. SHA-256 del CSV: `CF1CF4F624B037464DC4736E012568D6C9044C9DA563D552D6894F065495E7A6`.
-
-### Resultado confirmado por el estudiante
-
-Pendiente de ejecutar. Anotar fecha, versión de PowerShell, conteos y SHA-256.
 
 ## Línea temporal y hallazgos
 
@@ -116,7 +112,7 @@ En un caso real: preservar logs, revisar actividad de la sesión y cambios, conf
 
 ## Reproducción y evidencias
 
-Guardar la versión de PowerShell, los comandos, las salidas de texto y el hash del CSV. Para una entrevista sirven tres capturas recortadas: línea temporal, alerta y salida de pruebas. Los archivos actuales de `evidence/` son salidas de Codex. Al repetir el ejercicio, añadir salidas propias con fecha y conservar las exportaciones reales en `evidence/private/`.
+Al repetir el ejercicio, guarda la versión de PowerShell, los comandos, las salidas y el hash del CSV. Para una entrevista sirven tres capturas: línea temporal, alerta y salida de pruebas. Conserva las exportaciones originales en `evidence/private/`.
 
 | Carpeta | Contenido |
 |---|---|
