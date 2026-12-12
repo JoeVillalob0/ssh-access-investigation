@@ -1,0 +1,29 @@
+TIMELINE (UTC)
+
+timestamp_utc        host              event   account source_ip session_id
+-------------        ----              -----   ------- --------- ----------
+2026-12-09T23:46:35Z lab-ssh-portfolio success labuser 10.0.2.2
+2026-12-09T23:46:51Z lab-ssh-portfolio success labuser 10.0.2.2
+2026-12-09T23:47:00Z lab-ssh-portfolio success labuser 10.0.2.2
+2026-12-09T23:47:12Z lab-ssh-portfolio success labuser 10.0.2.2
+
+
+HOST, ACCOUNT AND SOURCE SUMMARY
+
+host              account source_ip failures successes first_utc            last_utc
+----              ------- --------- -------- --------- ---------            --------
+lab-ssh-portfolio labuser 10.0.2.2         0         4 2026-12-09T23:46:35Z 2026-12-09T23:47:12Z
+
+
+SUCCESS EVENTS (prior 5 minutes, same host, account and source)
+
+success_utc          host              account source_ip failure_count session_id
+-----------          ----              ------- --------- ------------- ----------
+2026-12-09T23:46:35Z lab-ssh-portfolio labuser 10.0.2.2              0
+2026-12-09T23:46:51Z lab-ssh-portfolio labuser 10.0.2.2              0
+2026-12-09T23:47:00Z lab-ssh-portfolio labuser 10.0.2.2              0
+2026-12-09T23:47:12Z lab-ssh-portfolio labuser 10.0.2.2              0
+
+
+DETECTION
+Alerts: 0

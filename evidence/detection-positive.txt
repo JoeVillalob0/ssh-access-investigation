@@ -1,0 +1,9 @@
+
+alert             : repeated_failures_then_success
+host              : srv-portfolio-01
+account           : deploy
+source_ip         : 192.0.2.44
+failure_count     : 6
+first_failure_utc : 2026-11-26T09:00:00Z
+success_utc       : 2026-11-26T09:02:04Z
+session_id        : S-104

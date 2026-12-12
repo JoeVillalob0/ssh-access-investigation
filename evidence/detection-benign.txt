@@ -1,0 +1,1 @@
+PASS ana : 0 alert(s)

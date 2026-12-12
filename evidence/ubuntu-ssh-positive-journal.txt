@@ -1,0 +1,6 @@
+2026-12-09T23:51:57Z lab-ssh-portfolio sshd: Failed publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]
+2026-12-09T23:51:58Z lab-ssh-portfolio sshd: Failed publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]
+2026-12-09T23:51:59Z lab-ssh-portfolio sshd: Failed publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]
+2026-12-09T23:52:00Z lab-ssh-portfolio sshd: Failed publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]
+2026-12-09T23:52:02Z lab-ssh-portfolio sshd: Failed publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]
+2026-12-09T23:52:03Z lab-ssh-portfolio sshd: Accepted publickey for labuser from 10.0.2.2 [port and key fingerprint omitted]

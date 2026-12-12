@@ -1,0 +1,4 @@
+PASS deploy : 1 alert(s)
+PASS ana : 0 alert(s)
+PASS window and isolation: boundary included, other events excluded
+PASS invalid timestamp rejected

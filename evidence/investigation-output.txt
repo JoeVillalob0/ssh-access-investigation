@@ -1,0 +1,31 @@
+TIMELINE (UTC)
+
+timestamp_utc        host             event          account source_ip     session_id
+-------------        ----             -----          ------- ---------     ----------
+2026-11-26T09:00:00Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:00:18Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:00:36Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:00:54Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:01:12Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:01:30Z srv-portfolio-01 failed         deploy  192.0.2.44
+2026-11-26T09:02:04Z srv-portfolio-01 success        deploy  192.0.2.44    S-104
+2026-11-26T09:02:20Z srv-portfolio-01 session_closed deploy  192.0.2.44    S-104
+2026-11-26T10:15:00Z srv-portfolio-01 failed         ana     198.51.100.18
+2026-11-26T10:15:32Z srv-portfolio-01 failed         ana     198.51.100.18
+2026-11-26T10:16:10Z srv-portfolio-01 success        ana     198.51.100.18 S-105
+
+
+HOST, ACCOUNT AND SOURCE SUMMARY
+
+host             account source_ip     failures successes first_utc            last_utc
+----             ------- ---------     -------- --------- ---------            --------
+srv-portfolio-01 ana     198.51.100.18        2         1 2026-11-26T10:15:00Z 2026-11-26T10:16:10Z
+srv-portfolio-01 deploy  192.0.2.44           6         1 2026-11-26T09:00:00Z 2026-11-26T09:02:20Z
+
+
+SUCCESS EVENTS (prior 5 minutes, same host, account and source)
+
+success_utc          host             account source_ip     failure_count session_id
+-----------          ----             ------- ---------     ------------- ----------
+2026-11-26T09:02:04Z srv-portfolio-01 deploy  192.0.2.44                6 S-104
+2026-11-26T10:16:10Z srv-portfolio-01 ana     198.51.100.18             2 S-105
